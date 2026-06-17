@@ -1,0 +1,14 @@
+<section
+  class="herobloc"
+  [style.background-color]="backgroundColor"
+  [style.backgroundImage]="
+    backgroundImage ? 'url(' + backgroundImage + ')' : 'none'
+  "
+>
+  <div class="herobloc-overlay"></div>
+  <div class="herobloc-content">
+    <h1 class="herobloc-title">{{ title }}</h1>
+    <p class="herobloc-subtitle">{{ subtitle }}</p>
+    <a href="{{ ctaLink }}" class="herobloc-cta">{{ ctaText }}</a>
+  </div>
+</section>
