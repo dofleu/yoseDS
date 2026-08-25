@@ -1,0 +1,160 @@
+<div class="form-container">
+  <div class="statistics-header">
+    <div>
+      <p class="eyebrow">Informations</p>
+      <h2>Feel the form</h2>
+    </div>
+  </div>
+
+  <!-- Shipping Information Form -->
+  <div class="form-card">
+    <div class="form-header">
+      <h3 class="form-title">Shipping information</h3>
+      <p class="form-subtitle">We ship within 2 working days</p>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Full Name</label>
+      <input
+        type="text"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().fullName"
+        (ngModelChange)="updateField('fullName', $event)"
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Location</label>
+      <select
+        class="form-input form-select"
+        [(ngModel)]="formData().location"
+        (ngModelChange)="updateField('location', $event)"
+      >
+        <option value="">Select location</option>
+        <option value="us">United States</option>
+        <option value="ca">Canada</option>
+        <option value="eu">Europe</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Delivery note</label>
+      <textarea
+        class="form-input form-textarea"
+        placeholder="Value"
+        [(ngModel)]="formData().deliveryNote"
+        (ngModelChange)="updateField('deliveryNote', $event)"
+      ></textarea>
+    </div>
+
+    <div class="form-checkbox">
+      <input
+        type="checkbox"
+        id="terms"
+        [(ngModel)]="formData().acceptTerms"
+        (ngModelChange)="updateField('acceptTerms', $event)"
+      />
+      <label for="terms" class="checkbox-label">
+        I accept the terms
+        <a href="#" class="checkbox-link">Read our T&Cs</a>
+      </label>
+    </div>
+
+    <button class="form-button" (click)="submitForm('shipping')">
+      Save shipping information
+    </button>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="form-card">
+    <div class="form-group">
+      <label class="form-label">Name</label>
+      <input
+        type="text"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().name"
+        (ngModelChange)="updateField('name', $event)"
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Surname</label>
+      <input
+        type="text"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().surname"
+        (ngModelChange)="updateField('surname', $event)"
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Email</label>
+      <input
+        type="email"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().email"
+        (ngModelChange)="updateField('email', $event)"
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Message</label>
+      <textarea
+        class="form-input form-textarea"
+        placeholder="Value"
+        [(ngModel)]="formData().message"
+        (ngModelChange)="updateField('message', $event)"
+      ></textarea>
+    </div>
+
+    <button class="form-button" (click)="submitForm('contact')">
+      Submit
+    </button>
+  </div>
+
+  <!-- Registration Form -->
+  <div class="form-card">
+    <div class="form-group">
+      <label class="form-label">Email</label>
+      <input
+        type="email"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().email"
+        (ngModelChange)="updateField('email', $event)"
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Password</label>
+      <input
+        type="password"
+        class="form-input"
+        placeholder="Value"
+        [(ngModel)]="formData().password"
+        (ngModelChange)="updateField('password', $event)"
+      />
+    </div>
+
+    <div class="form-checkbox">
+      <input
+        type="checkbox"
+        id="policy"
+        [(ngModel)]="formData().agreePolicy"
+        (ngModelChange)="updateField('agreePolicy', $event)"
+      />
+      <label for="policy" class="checkbox-label">
+        <span class="checkbox-label-title">Label</span>
+        <span class="checkbox-label-description">Description</span>
+      </label>
+    </div>
+
+    <button class="form-button" (click)="submitForm('register')">
+      Register
+    </button>
+  </div>
+</div>
