@@ -93,9 +93,16 @@
 }
 
 .form-input:focus {
-  outline: none;
   border-color: #6366f1;
   box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.form-input:focus-visible,
+.form-button:focus-visible,
+.form-checkbox input:focus-visible,
+.checkbox-link:focus-visible {
+  outline: 3px solid #6366f1;
+  outline-offset: 2px;
 }
 
 .form-select {
