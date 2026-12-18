@@ -9,6 +9,10 @@
   box-sizing: border-box;
 }
 
+:host {
+  display: block;
+}
+
 @media screen and (max-width: 768px) {
   .app-container {
     padding: 1rem;
